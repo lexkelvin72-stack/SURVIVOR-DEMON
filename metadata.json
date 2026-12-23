@@ -1,0 +1,8 @@
+{
+  "name": "SURVIVOR DEMON",
+  "description": "Jogo roguelite top-down 2.5D de sobrevivência em pixel art com armadura Steampunk enferrujada, cenários procedurais biológicos, 200 criaturas, 20 armas evolutivas e 20 trajes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
